@@ -7,6 +7,8 @@
 - From there install the query framework from tanstack - `npm i @tanstack/react-query`
 - We will also use the react-icons, so `npm i react-icons`
 - We are using Axios as our api engine, so `npm i axios`
+- We will use debounce to wait for recommended users during typing, so `npm i use-debounce`
+- We will use toast notifications from Sonner, so `npm i sonner`
 - You will need to use the custom index.css - `./index.css`
 
 ## Configuration

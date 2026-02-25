@@ -9,21 +9,24 @@ body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: #f0f2f5;
   color: #333;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
+}
+
+.clear {
+  position: absolute;
+  right: 0.85em;
+  top: 0.85em;
+  cursor: pointer;
 }
 
 .container {
-  width: 100%;
-  min-width: 400px;
+  width: 40%;
   background: #fff;
   padding: 2.5rem 2rem;
   border-radius: 12px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   text-align: center;
+  margin: 0 auto;
+  margin-top: 2em;
 }
 
 h1 {
